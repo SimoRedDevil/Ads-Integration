@@ -1,0 +1,29 @@
+PODS:
+  - applovin_max (4.6.4):
+    - AppLovinSDK (= 13.6.3)
+    - Flutter
+  - AppLovinSDK (13.6.3)
+  - Flutter (1.0.0)
+
+DEPENDENCIES:
+  - applovin_max (from `.symlinks/plugins/applovin_max/ios`)
+  - Flutter (from `Flutter`)
+
+SPEC REPOS:
+  trunk:
+    - AppLovinSDK
+
+EXTERNAL SOURCES:
+  applovin_max:
+    :path: ".symlinks/plugins/applovin_max/ios"
+  Flutter:
+    :path: Flutter
+
+SPEC CHECKSUMS:
+  applovin_max: 90f1b944d5772b882ff8714d2c312901209c1289
+  AppLovinSDK: f3da9503e8193d8c4badc1a9965d73a0779812fa
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+
+PODFILE CHECKSUM: adec5a9e862437de0efeef6fd95b8ede4171ab59
+
+COCOAPODS: 1.17.0

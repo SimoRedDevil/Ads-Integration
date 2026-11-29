@@ -1,0 +1,26 @@
+{
+  "ads": {
+    "admob": {
+      "openAdsIds": "ca-app-pub-0000000000000000/0000000000",
+      "bannerIds": ["ca-app-pub-0000000000000000/0000000000"],
+      "interIds": ["ca-app-pub-0000000000000000/0000000000"],
+      "nativeIds": ["ca-app-pub-0000000000000000/0000000000"],
+      "rewardIds": ["ca-app-pub-0000000000000000/0000000000"]
+    },
+    "applovin": {
+        "sdk_key": "",
+        "bannerId": "",
+        "openAdsIds":"",
+        "interId": "",
+        "nativeId": "",
+        "rewardId": ""
+    },
+    "settings": {
+      "openads": "admob",
+      "banners": "admob",
+      "inters": "admob",
+      "nativees": "admob",
+      "rewards": "admob"
+    }
+  }
+}
